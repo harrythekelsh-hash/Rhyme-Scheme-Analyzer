@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Rap Rhyme Analyzer",
+    "slug": "rap-rhyme-analyzer",
+    "version": "1.0.0",
+    "android": {
+      "package": "com.raprhymeanalyzer.app"
+    }
+  }
+}
